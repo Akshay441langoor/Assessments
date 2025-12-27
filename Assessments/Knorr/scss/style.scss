@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.hero_section{
+    position: relative;
+}
+
+
+.mob_banners .slide{
+    display: none;
+    position: relative;
+    width: 100%;
+    height: auto;
+    &.active{
+        display: block;
+    }
+    
+}
+.mob_banners .slide picture,
+.mob_banners .slide img{
+    display: block;
+    width: 100%;
+}
+
+.mob_banners .slide:not(:first-child)::after{
+    @media (min-width: 768px){
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: url(../Assets/Overlay.png);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+}
+.slide_text{
+    position: absolute;
+    max-width: 335px;
+    bottom: 31px;
+    left: 20px;
+    display: flex;
+    z-index: 4;
+    flex-direction: column;
+
+    @media (min-width: 768px){
+        max-width: 800px;
+    }
+
+}
+
+h1, h2{
+    color: #FFFFFF;
+    font-weight: 700;
+    font-family: "Lilita One", sans-serif;
+}
+h1{
+    font-size: 18px;
+
+    @media (min-width: 768px){
+        font-size: 32px;
+    }
+}
+
+h2{
+    font-size: 24px;
+
+    @media (min-width: 768px){
+        font-size: 48px;
+    }
+}
+
+.mob_banners{
+    display: flex;
+}
+
+
+
+.carousel{
+    position: relative;
+    padding: 16px 16px 0px 16px;
+    display: flex;
+    min-height: 64px;
+}
+.prev, .nxt{
+    position: relative;
+    width: 48px;
+    border-radius: 25px;
+    border: 2px solid #007A33;
+    cursor: pointer;
+
+    &::before{
+        content:"";
+        position: absolute;
+        width: 24px;
+        height: 24px;
+        top: 22%;
+        left: 22%;
+        background-image: url(../Assets/lefticons.svg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+        display: block;
+    }
+}
+
+.nxt{
+    &::before{
+        background-image: url('../Assets/righticons.svg');
+        left: 26%;
+    }
+
+}
+
+.prev:hover{
+    background-color: #007A33;
+    &::before{
+        background-image: url(../Assets/leftwhiteIcons.svg);
+    }
+}
+
+.nxt:hover{
+    background-color: #007A33;
+    &::before{
+        transform: rotate(180deg);
+        background-image: url(../Assets/leftwhiteIcons.svg);
+    }
+}
+
+
+.swiper_pagination{
+    position: relative;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.dot{
+    width: 12px;
+    height: 12px;
+    border-radius: 10px;
+    display: inline-block;
+    border: 1px solid #007A33;
+    cursor: pointer;
+
+    &.active{
+        background-color: #007A33;
+    }
+}
