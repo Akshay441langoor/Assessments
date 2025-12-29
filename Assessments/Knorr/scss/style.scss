@@ -13,7 +13,7 @@
     position: relative;
     width: 100%;
     height: auto;
-    &.active{
+    &.active{   
         display: block;
     }
     
@@ -150,3 +150,88 @@ h2{
         background-color: #007A33;
     }
 }
+
+.section_two{
+    position: relative;
+}
+
+.container{
+    margin: 0 auto;
+    padding: 0px 16px 0px 16px;
+}
+
+.search_section{
+    padding-top: 80px;
+}
+
+h3{
+    font-size: 24px;
+    font-weight: 700;
+    font-family: "Lilita One", sans-serif;
+    color: #007A33;
+    text-align: center;
+}
+
+.search_wrap{
+    margin: 24px 0px 24px 0px;
+    box-shadow: 0px 4px 12.3px 0px #00000040;
+    padding: 0px 0px 0px 16px;
+    border-radius: 6px;
+}
+
+.search_form{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+button{
+    border: none;
+    background-color: transparent;
+}
+.search_label{
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 auto 0 0;
+    @media (min-width: 768px){
+        font-size: 18px;
+    }
+}
+
+.voice_search{
+    background-image: url(../Assets/microphoneicon.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 24px;
+    height: 24px;
+    padding: 0;
+    margin-right: 8px;
+}
+
+.search_btn{
+    position: relative;
+    font-size: 0px;
+    border-radius: 0px 6px 6px 0px;
+    background-color: #007A33;
+    color: #FFFFFF;
+    width: 56px;
+    height: 80px;
+    &:before{
+        content: "";
+        position: absolute;
+        background-image: url(../Assets/searchicon.svg);
+        background-repeat: no-repeat;
+        background-size: contain;
+        transform: translateY(-50%);
+        top: 50%;
+        left: 32%;
+        width: 24px;
+        height: 24px;
+    }
+    @media (min-width:768px){
+        width: 133px;
+        font-size: 16px;
+    }
+}
+
+
